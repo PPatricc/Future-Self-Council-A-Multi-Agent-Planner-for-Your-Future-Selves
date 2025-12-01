@@ -1,0 +1,114 @@
+{
+  "tasks": [
+    {
+      "title": "Morning standup meeting",
+      "category": "work",
+      "duration_minutes": 30,
+      "deadline": "2025-12-01T23:59:00",
+      "priority": "high",
+      "energy_level_required": 4
+    },
+    {
+      "title": "Deep work: Feature implementation",
+      "category": "work",
+      "duration_minutes": 120,
+      "deadline": "2025-12-01T18:00:00",
+      "priority": "critical",
+      "energy_level_required": 9
+    },
+    {
+      "title": "Code review",
+      "category": "work",
+      "duration_minutes": 45,
+      "deadline": "2025-12-01T17:00:00",
+      "priority": "high",
+      "energy_level_required": 7
+    },
+    {
+      "title": "Online course: Advanced Python",
+      "category": "learning",
+      "duration_minutes": 60,
+      "deadline": "2025-12-01T22:00:00",
+      "priority": "medium",
+      "energy_level_required": 6
+    },
+    {
+      "title": "Gym workout",
+      "category": "health",
+      "duration_minutes": 45,
+      "deadline": "2025-12-01T20:00:00",
+      "priority": "medium",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Email and Slack catch-up",
+      "category": "work",
+      "duration_minutes": 30,
+      "deadline": "2025-12-01T12:00:00",
+      "priority": "medium",
+      "energy_level_required": 3
+    },
+    {
+      "title": "Grocery shopping",
+      "category": "errands",
+      "duration_minutes": 40,
+      "deadline": "2025-12-01T19:00:00",
+      "priority": "low",
+      "transport_mode": "walk",
+      "energy_level_required": 3
+    },
+    {
+      "title": "Prepare healthy dinner",
+      "category": "personal",
+      "duration_minutes": 45,
+      "deadline": "2025-12-01T20:30:00",
+      "priority": "medium",
+      "energy_level_required": 3
+    }
+  ],
+  "constraints": {
+    "available_windows": [
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-01"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-01"
+      }
+    ],
+    "hard_constraints": [
+      {
+        "name": "no_late_work",
+        "description": "No tasks after 9 PM",
+        "constraint_type": "no_tasks_after",
+        "value": "21"
+      }
+    ],
+    "soft_preferences": [
+      {
+        "name": "morning_focus",
+        "description": "Prefer deep work in the morning",
+        "preference_type": "time_preference",
+        "value": "morning",
+        "weight": 0.8
+      },
+      {
+        "name": "exercise_evening",
+        "description": "Prefer exercise in the evening",
+        "preference_type": "category_time",
+        "value": "health:evening",
+        "weight": 0.6
+      }
+    ],
+    "min_sleep_hours": 7.5,
+    "max_work_hours_per_day": 7,
+    "min_break_minutes_per_work_hour": 10,
+    "exercise_minutes_per_day": 45
+  },
+  "planning_horizon_days": 1,
+  "max_iterations": 5,
+  "quality_threshold": 75.0
+}

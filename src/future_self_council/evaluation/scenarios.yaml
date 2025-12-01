@@ -1,0 +1,225 @@
+scenarios:
+  - name: "busy_workday"
+    description: "A typical busy workday with multiple meetings and deadlines"
+    tasks:
+      - title: "Team standup meeting"
+        category: "work"
+        duration_minutes: 30
+        priority: "high"
+        energy_level_required: 4
+      - title: "Code review for PR #123"
+        category: "work"
+        duration_minutes: 60
+        priority: "high"
+        energy_level_required: 7
+      - title: "Write technical documentation"
+        category: "work"
+        duration_minutes: 90
+        priority: "medium"
+        energy_level_required: 8
+      - title: "Client presentation prep"
+        category: "work"
+        duration_minutes: 120
+        priority: "critical"
+        energy_level_required: 9
+      - title: "Online course module"
+        category: "learning"
+        duration_minutes: 45
+        priority: "medium"
+        energy_level_required: 6
+      - title: "Gym session"
+        category: "health"
+        duration_minutes: 60
+        priority: "medium"
+        energy_level_required: 5
+      - title: "Grocery shopping"
+        category: "errands"
+        duration_minutes: 45
+        priority: "low"
+        energy_level_required: 3
+      - title: "Email catch-up"
+        category: "work"
+        duration_minutes: 30
+        priority: "medium"
+        energy_level_required: 4
+    constraints:
+      min_sleep_hours: 7
+      max_work_hours_per_day: 8
+      exercise_minutes_per_day: 30
+      available_windows:
+        - start: "08:00"
+          end: "22:00"
+
+  - name: "learning_focused_day"
+    description: "A day focused on skill development and learning"
+    tasks:
+      - title: "Machine learning course"
+        category: "learning"
+        duration_minutes: 90
+        priority: "high"
+        energy_level_required: 8
+      - title: "Practice coding problems"
+        category: "learning"
+        duration_minutes: 60
+        priority: "medium"
+        energy_level_required: 7
+      - title: "Read technical book"
+        category: "learning"
+        duration_minutes: 45
+        priority: "medium"
+        energy_level_required: 6
+      - title: "Morning run"
+        category: "health"
+        duration_minutes: 30
+        priority: "high"
+        energy_level_required: 5
+      - title: "Quick work check-in"
+        category: "work"
+        duration_minutes: 30
+        priority: "medium"
+        energy_level_required: 4
+      - title: "Meditation"
+        category: "health"
+        duration_minutes: 20
+        priority: "low"
+        energy_level_required: 2
+    constraints:
+      min_sleep_hours: 8
+      max_work_hours_per_day: 2
+      exercise_minutes_per_day: 30
+
+  - name: "overloaded_schedule"
+    description: "An unrealistic schedule to test constraint handling"
+    tasks:
+      - title: "Project A deep work"
+        category: "work"
+        duration_minutes: 180
+        priority: "critical"
+        energy_level_required: 9
+      - title: "Project B deep work"
+        category: "work"
+        duration_minutes: 180
+        priority: "critical"
+        energy_level_required: 9
+      - title: "Project C analysis"
+        category: "work"
+        duration_minutes: 120
+        priority: "high"
+        energy_level_required: 8
+      - title: "Team meetings"
+        category: "work"
+        duration_minutes: 120
+        priority: "high"
+        energy_level_required: 5
+      - title: "Code reviews"
+        category: "work"
+        duration_minutes: 90
+        priority: "medium"
+        energy_level_required: 6
+      - title: "Email and admin"
+        category: "work"
+        duration_minutes: 60
+        priority: "medium"
+        energy_level_required: 4
+      - title: "Gym"
+        category: "health"
+        duration_minutes: 60
+        priority: "low"
+        energy_level_required: 5
+    constraints:
+      min_sleep_hours: 7
+      max_work_hours_per_day: 8
+      exercise_minutes_per_day: 30
+
+  - name: "balanced_week_day"
+    description: "A well-balanced day with work, learning, health, and personal time"
+    tasks:
+      - title: "Morning focused work"
+        category: "work"
+        duration_minutes: 120
+        priority: "high"
+        energy_level_required: 8
+      - title: "Afternoon meetings"
+        category: "work"
+        duration_minutes: 90
+        priority: "medium"
+        energy_level_required: 5
+      - title: "Learning new framework"
+        category: "learning"
+        duration_minutes: 60
+        priority: "medium"
+        energy_level_required: 7
+      - title: "Exercise"
+        category: "health"
+        duration_minutes: 45
+        priority: "high"
+        energy_level_required: 5
+      - title: "Cooking healthy dinner"
+        category: "personal"
+        duration_minutes: 45
+        priority: "medium"
+        energy_level_required: 3
+      - title: "Reading for pleasure"
+        category: "rest"
+        duration_minutes: 30
+        priority: "low"
+        energy_level_required: 2
+    constraints:
+      min_sleep_hours: 8
+      max_work_hours_per_day: 6
+      exercise_minutes_per_day: 45
+
+  - name: "sustainability_focus"
+    description: "A day designed to minimize environmental impact"
+    tasks:
+      - title: "Remote work session"
+        category: "work"
+        duration_minutes: 180
+        priority: "high"
+        energy_level_required: 7
+        transport_mode: "remote"
+      - title: "Virtual team meeting"
+        category: "work"
+        duration_minutes: 60
+        priority: "medium"
+        energy_level_required: 5
+        transport_mode: "remote"
+      - title: "Bike to local cafe for change of scenery"
+        category: "personal"
+        duration_minutes: 90
+        priority: "low"
+        energy_level_required: 4
+        transport_mode: "bike"
+      - title: "Meal prep for the week"
+        category: "personal"
+        duration_minutes: 90
+        priority: "medium"
+        energy_level_required: 4
+      - title: "Evening walk"
+        category: "health"
+        duration_minutes: 30
+        priority: "medium"
+        energy_level_required: 3
+        transport_mode: "walk"
+    constraints:
+      min_sleep_hours: 8
+      max_work_hours_per_day: 6
+      exercise_minutes_per_day: 30
+
+evaluation_config:
+  max_iterations: 5
+  quality_threshold: 70.0
+  compare_with_baselines:
+    - "fifo"
+    - "priority_only"
+    - "random"
+  metrics_to_track:
+    - "composite_score"
+    - "comfort_score"
+    - "career_score"
+    - "health_score"
+    - "sustainability_score"
+    - "feasibility_score"
+    - "unscheduled_count"
+    - "conflict_count"
+    - "iterations_used"

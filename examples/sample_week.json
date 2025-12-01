@@ -1,0 +1,248 @@
+{
+  "tasks": [
+    {
+      "title": "Project kickoff meeting",
+      "category": "work",
+      "duration_minutes": 60,
+      "deadline": "2025-12-01T12:00:00",
+      "priority": "critical",
+      "energy_level_required": 6
+    },
+    {
+      "title": "Sprint planning",
+      "category": "work",
+      "duration_minutes": 90,
+      "deadline": "2025-12-01T17:00:00",
+      "priority": "high",
+      "energy_level_required": 7
+    },
+    {
+      "title": "API development",
+      "category": "work",
+      "duration_minutes": 180,
+      "deadline": "2025-12-03T18:00:00",
+      "priority": "critical",
+      "energy_level_required": 9
+    },
+    {
+      "title": "Write unit tests",
+      "category": "work",
+      "duration_minutes": 120,
+      "deadline": "2025-12-04T18:00:00",
+      "priority": "high",
+      "energy_level_required": 8
+    },
+    {
+      "title": "Documentation update",
+      "category": "work",
+      "duration_minutes": 90,
+      "deadline": "2025-12-05T17:00:00",
+      "priority": "medium",
+      "energy_level_required": 6
+    },
+    {
+      "title": "1:1 with manager",
+      "category": "work",
+      "duration_minutes": 30,
+      "deadline": "2025-12-02T16:00:00",
+      "priority": "high",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Machine Learning course - Module 1",
+      "category": "learning",
+      "duration_minutes": 60,
+      "deadline": "2025-12-02T22:00:00",
+      "priority": "medium",
+      "energy_level_required": 7
+    },
+    {
+      "title": "Machine Learning course - Module 2",
+      "category": "learning",
+      "duration_minutes": 60,
+      "deadline": "2025-12-04T22:00:00",
+      "priority": "medium",
+      "energy_level_required": 7
+    },
+    {
+      "title": "Read 'Designing Data-Intensive Applications'",
+      "category": "learning",
+      "duration_minutes": 45,
+      "deadline": "2025-12-05T22:00:00",
+      "priority": "low",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Monday gym session",
+      "category": "health",
+      "duration_minutes": 60,
+      "deadline": "2025-12-01T20:00:00",
+      "priority": "high",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Wednesday run",
+      "category": "health",
+      "duration_minutes": 45,
+      "deadline": "2025-12-03T20:00:00",
+      "priority": "medium",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Friday gym session",
+      "category": "health",
+      "duration_minutes": 60,
+      "deadline": "2025-12-05T20:00:00",
+      "priority": "high",
+      "energy_level_required": 5
+    },
+    {
+      "title": "Weekly meal prep",
+      "category": "personal",
+      "duration_minutes": 120,
+      "deadline": "2025-12-01T18:00:00",
+      "priority": "medium",
+      "energy_level_required": 4
+    },
+    {
+      "title": "Grocery shopping",
+      "category": "errands",
+      "duration_minutes": 45,
+      "deadline": "2025-12-01T16:00:00",
+      "priority": "medium",
+      "transport_mode": "walk",
+      "energy_level_required": 3
+    },
+    {
+      "title": "Dentist appointment",
+      "category": "health",
+      "duration_minutes": 60,
+      "deadline": "2025-12-03T11:00:00",
+      "priority": "critical",
+      "is_flexible": false,
+      "energy_level_required": 3
+    },
+    {
+      "title": "Catch up with friends",
+      "category": "social",
+      "duration_minutes": 120,
+      "deadline": "2025-12-05T22:00:00",
+      "priority": "medium",
+      "energy_level_required": 4
+    },
+    {
+      "title": "Pay bills and budgeting",
+      "category": "errands",
+      "duration_minutes": 30,
+      "deadline": "2025-12-02T22:00:00",
+      "priority": "high",
+      "energy_level_required": 4
+    },
+    {
+      "title": "Clean apartment",
+      "category": "personal",
+      "duration_minutes": 60,
+      "deadline": "2025-12-05T18:00:00",
+      "priority": "low",
+      "energy_level_required": 4
+    }
+  ],
+  "constraints": {
+    "available_windows": [
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-01"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-01"
+      },
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-02"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-02"
+      },
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-03"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-03"
+      },
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-04"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-04"
+      },
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "date": "2025-12-05"
+      },
+      {
+        "start": "13:00",
+        "end": "21:00",
+        "date": "2025-12-05"
+      }
+    ],
+    "hard_constraints": [
+      {
+        "name": "no_late_work",
+        "description": "No tasks after 9 PM",
+        "constraint_type": "no_tasks_after",
+        "value": "21"
+      },
+      {
+        "name": "no_early_start",
+        "description": "No tasks before 8 AM",
+        "constraint_type": "no_tasks_before",
+        "value": "8"
+      }
+    ],
+    "soft_preferences": [
+      {
+        "name": "morning_focus",
+        "description": "Prefer deep work in the morning",
+        "preference_type": "time_preference",
+        "value": "morning",
+        "weight": 0.9
+      },
+      {
+        "name": "afternoon_meetings",
+        "description": "Prefer meetings in the afternoon",
+        "preference_type": "category_time",
+        "value": "meetings:afternoon",
+        "weight": 0.7
+      },
+      {
+        "name": "evening_exercise",
+        "description": "Prefer exercise in the evening",
+        "preference_type": "category_time",
+        "value": "health:evening",
+        "weight": 0.6
+      }
+    ],
+    "min_sleep_hours": 7.5,
+    "max_work_hours_per_day": 7,
+    "min_break_minutes_per_work_hour": 10,
+    "exercise_minutes_per_day": 45
+  },
+  "planning_horizon_days": 5,
+  "max_iterations": 5,
+  "quality_threshold": 70.0
+}
